@@ -1,0 +1,203 @@
+{
+  "asset": "Nonon_Purity",
+  "status": "PASS",
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "name": "tri_budget",
+      "status": "PASS",
+      "detail": "80420 tris across 17 modular meshes"
+    },
+    {
+      "name": "zero_degenerate_faces",
+      "status": "PASS",
+      "detail": "degenerate faces = 0"
+    },
+    {
+      "name": "uv_coverage",
+      "status": "PASS",
+      "detail": "missing UVs = []"
+    },
+    {
+      "name": "identity_transforms",
+      "status": "PASS",
+      "detail": "unapplied = [], arm_scale=[1.0, 1.0, 1.0]"
+    },
+    {
+      "name": "hero_height_1.20m",
+      "status": "PASS",
+      "detail": "height = 1.2000 m (target 1.200 \u00b1 0.005 m)"
+    },
+    {
+      "name": "ground_contact_z0",
+      "status": "PASS",
+      "detail": "min_z = -0.00000 m (< 0.001 m)"
+    },
+    {
+      "name": "skinning_weights",
+      "status": "PASS",
+      "detail": "unweighted=0, >4_inf=0, bad_sum=0"
+    },
+    {
+      "name": "eye_outward_normals",
+      "status": "PASS",
+      "detail": "inverted eye/eyelid polys = 0"
+    },
+    {
+      "name": "prop_rigidness_invariant",
+      "status": "PASS",
+      "detail": "max pairwise drift = 0.0000002 m across ['Idle', 'Happy_Sway', 'Casual_Walk', 'Big_Wave_Hello']"
+    },
+    {
+      "name": "anim_zero_spiderweb_stretch",
+      "status": "PASS",
+      "detail": "max edge stretch across all 4 clips = 2.485x (< 2.5x)"
+    },
+    {
+      "name": "glb_roundtrip",
+      "status": "PASS",
+      "detail": "meshes=18, bones=48, actions=10, blink_morph_meshes=6"
+    }
+  ],
+  "metrics": {
+    "parts": [
+      {
+        "name": "Nonon_ArmHand_L",
+        "verts": 2451,
+        "tris": 4896,
+        "vgroups": 12
+      },
+      {
+        "name": "Nonon_ArmHand_R",
+        "verts": 2451,
+        "tris": 4896,
+        "vgroups": 12
+      },
+      {
+        "name": "Nonon_BaseBody",
+        "verts": 31218,
+        "tris": 62280,
+        "vgroups": 24
+      },
+      {
+        "name": "Nonon_EyeIris_L",
+        "verts": 441,
+        "tris": 800,
+        "vgroups": 1
+      },
+      {
+        "name": "Nonon_EyeIris_R",
+        "verts": 441,
+        "tris": 800,
+        "vgroups": 1
+      },
+      {
+        "name": "Nonon_EyeSclera_L",
+        "verts": 441,
+        "tris": 800,
+        "vgroups": 1
+      },
+      {
+        "name": "Nonon_EyeSclera_R",
+        "verts": 441,
+        "tris": 800,
+        "vgroups": 1
+      },
+      {
+        "name": "Nonon_Eyelid_L",
+        "verts": 464,
+        "tris": 828,
+        "vgroups": 1
+      },
+      {
+        "name": "Nonon_Eyelid_R",
+        "verts": 464,
+        "tris": 828,
+        "vgroups": 1
+      },
+      {
+        "name": "Nonon_HoodTail_L",
+        "verts": 322,
+        "tris": 640,
+        "vgroups": 3
+      },
+      {
+        "name": "Nonon_HoodTail_R",
+        "verts": 322,
+        "tris": 640,
+        "vgroups": 3
+      },
+      {
+        "name": "Nonon_HoodTopCollar",
+        "verts": 242,
+        "tris": 480,
+        "vgroups": 1
+      },
+      {
+        "name": "Nonon_HoodTopKnob",
+        "verts": 434,
+        "tris": 864,
+        "vgroups": 1
+      },
+      {
+        "name": "Prop_ChestBadge_Diamond",
+        "verts": 56,
+        "tris": 108,
+        "vgroups": 1
+      },
+      {
+        "name": "Prop_ChestBadge_GoldCross",
+        "verts": 64,
+        "tris": 120,
+        "vgroups": 1
+      },
+      {
+        "name": "Prop_ShoePom_L",
+        "verts": 162,
+        "tris": 320,
+        "vgroups": 1
+      },
+      {
+        "name": "Prop_ShoePom_R",
+        "verts": 162,
+        "tris": 320,
+        "vgroups": 1
+      }
+    ],
+    "total_meshes": 17,
+    "total_verts": 40576,
+    "total_tris": 80420,
+    "bone_count": 48,
+    "height_m": 1.2,
+    "min_z_m": -0.0,
+    "max_z_m": 1.2,
+    "inverted_eye_polys": 0,
+    "max_rigid_prop_drift_m": 2e-07,
+    "max_anim_edge_stretch": 2.485,
+    "clips_tested": [
+      "Idle",
+      "Happy_Sway",
+      "Casual_Walk",
+      "Big_Wave_Hello"
+    ],
+    "roundtrip_glb": {
+      "meshes": 18,
+      "bones": 48,
+      "actions": [
+        "Big_Wave_Hello",
+        "Casual_Walk",
+        "Happy_Sway",
+        "Idle",
+        "Nonon_EyeIris_L_IdleBlink",
+        "Nonon_EyeIris_R_IdleBlink",
+        "Nonon_EyeSclera_L_IdleBlink",
+        "Nonon_EyeSclera_R_IdleBlink",
+        "Nonon_Eyelid_L_IdleBlink",
+        "Nonon_Eyelid_R_IdleBlink"
+      ],
+      "morph_meshes": 6,
+      "file_mb": 14.07
+    }
+  }
+}

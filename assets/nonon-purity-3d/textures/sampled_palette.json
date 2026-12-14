@@ -1,0 +1,27 @@
+{
+  "hood_cobalt_srgb": [
+    0.162,
+    0.1587,
+    0.5475
+  ],
+  "hood_cobalt_hex": "#29288c",
+  "bangs_lavender_srgb": [
+    0.438,
+    0.1991,
+    0.6074
+  ],
+  "bangs_lavender_hex": "#70339b",
+  "sock_pink_srgb": [
+    0.7064,
+    0.3569,
+    0.4495
+  ],
+  "sock_pink_hex": "#b45b73",
+  "shoe_cyan_srgb": [
+    0.141,
+    0.767,
+    0.7837
+  ],
+  "shoe_cyan_hex": "#24c4c8",
+  "skin_hex": "#edeaf3"
+}

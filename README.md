@@ -36,14 +36,24 @@ were archived for study and recorded separately. Some VRMs contain author-only /
 redistribution-prohibited metadata despite a repository-level VPL license; those
 files are not republished by this sample.
 
-## Nonon Hero 3D Asset Package (`assets/nonon-hero-3d/`)
+## Nonon 3D & Pixel-Art RPG Asset Packages (`assets/`)
 
-A custom, production-ready, rigged, and animated 3D hero character (`BEARISH` + `ALARMED` + `LIGHTER` + `SIMPLE BOY` + `HANDS: NONE`) built specifically for game engine integration (Three.js / WebGL, Unreal Engine 5, Unity, and Blender 4.5+) is checked in under [`assets/nonon-hero-3d/`](assets/nonon-hero-3d/README.md).
+Custom, production-ready, rigged, animated 3D hero characters and matching 64×64 pixel-art RPG sprite sheets built specifically for game engine integration (Three.js / WebGL, Unreal Engine 5, Unity, Godot, and HTML5 Canvas / PixiJS / Phaser) are checked in under `assets/` (stored outside `public/` so web builds and Cloudflare static deployments stay lean and unaffected):
 
-- **Formats:** `Nonon_Hero.glb` (2K game-ready), `Nonon_Hero_4K.glb` (4K showcase), `Nonon_Hero.fbx` (UE5/Unity), `Nonon_Hero.blend` (master editable source), plus 5 standalone modular part `.glb` files and calibrated 4K/2K PBR maps.
-- **Rig & Animation:** 51-bone skeleton (24 humanoid core + 16 articulated 4-digit finger bones + 11 rigid prop/gaze/earflap sockets), 4 NLA clips (`Idle`, `Happy_Sway`, `Casual_Walk`, `Big_Wave_Hello`), and zero-Z-fight `Blink_L`/`Blink_R` morph targets.
-- **Verification:** Passes all `11/11` automated QA checks ([`qa_validation_report.json`](assets/nonon-hero-3d/qa_validation_report.json)), with full 360° turntable/motion reels and macro inspection sheets in [`assets/nonon-hero-3d/previews/`](assets/nonon-hero-3d/previews/).
-- Stored outside `public/` so web builds and static worker deployments stay lean and unaffected.
+### 1. Nonon Hero 3D (`assets/nonon-hero-3d/`)
+- **Traits:** `BEARISH` + `ALARMED` + `LIGHTER` + `SIMPLE BOY` + `HANDS: NONE` — see [`assets/nonon-hero-3d/README.md`](assets/nonon-hero-3d/README.md).
+- **Formats:** `Nonon_Hero.glb` (2K game-ready), `Nonon_Hero_4K.glb` (4K showcase), `Nonon_Hero.fbx` (UE5/Unity), `Nonon_Hero.blend`, 5 modular part `.glb`s, and 4K/2K calibrated PBR maps.
+- **Rig & QA:** 51-bone skeleton, 4 NLA clips, zero-Z-fight `Blink_L`/`Blink_R` morphs, **11/11 QA PASS** ([`qa_validation_report.json`](assets/nonon-hero-3d/qa_validation_report.json)).
+
+### 2. Nonon Purity 3D (`assets/nonon-purity-3d/`)
+- **Traits:** `COSTUME: PURITY` + `NOGGIN: BLUE POPPER` + `HAIR: POPPER` + `EYES: ICONIC WIZARDRY` + `SHOES: POPPERS CELESTE` + `HANDS: NONE` — see [`assets/nonon-purity-3d/README.md`](assets/nonon-purity-3d/README.md).
+- **Formats:** `Nonon_Purity.glb` (`13.42 MiB`), `Nonon_Purity_4K.glb`, `Nonon_Purity.fbx`, `Nonon_Purity.blend`, 5 modular part `.glb`s, and calibrated 4K/2K PBR + 2K purple-star iris textures.
+- **Rig & QA:** 48-bone skeleton (incl. 16 articulated 4-digit finger bones, 2-bone spring magenta hood tails, and rigid crown/badge sockets), 4 NLA clips, bangs-immune glass-smooth `Blink_L`/`Blink_R` morphs, **11/11 QA PASS** ([`qa_validation_report.json`](assets/nonon-purity-3d/qa/qa_validation_report.json)) + Astra 6.3 Ultra audit ([`astra_final_qa_audit.md`](assets/nonon-purity-3d/qa/astra_final_qa_audit.md)).
+
+### 3. Pixel-Art RPG Sprite Packs (`assets/rpg-sprites/`)
+- **Characters:** Both **`Nonon_Purity`** and **`Nonon_Hero`** — see [`assets/rpg-sprites/README.md`](assets/rpg-sprites/README.md).
+- **Spec:** Native `64×64 px` transparent PNG cells with locked `(32, 59)` sole pivot, crisp 1px `#2E2232` outer silhouette outline, 36-color cel quantization, and elliptical tile drop shadow.
+- **Sheets:** 4-direction core atlas (`down/left/right/up` × `idle[4 w/ blink]` + `walk[4]` + `wave[4]`), 8-direction walk atlas (`S/SW/W/NW/N/NE/E/SE` × `4`), standalone idle sprites, 4× crisp previews, animated loop GIFs, live-game drop-in comparison preview, and complete 80-frame `spritesheet.json` metadata per character.
 
 Milady's original metadata URL for token #1000 incorrectly serves #1001. The
 sample uses the correctly identified official maker record, which matches the
