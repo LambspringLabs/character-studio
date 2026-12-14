@@ -36,6 +36,15 @@ were archived for study and recorded separately. Some VRMs contain author-only /
 redistribution-prohibited metadata despite a repository-level VPL license; those
 files are not republished by this sample.
 
+## Nonon Hero 3D Asset Package (`assets/nonon-hero-3d/`)
+
+A custom, production-ready, rigged, and animated 3D hero character (`BEARISH` + `ALARMED` + `LIGHTER` + `SIMPLE BOY` + `HANDS: NONE`) built specifically for game engine integration (Three.js / WebGL, Unreal Engine 5, Unity, and Blender 4.5+) is checked in under [`assets/nonon-hero-3d/`](assets/nonon-hero-3d/README.md).
+
+- **Formats:** `Nonon_Hero.glb` (2K game-ready), `Nonon_Hero_4K.glb` (4K showcase), `Nonon_Hero.fbx` (UE5/Unity), `Nonon_Hero.blend` (master editable source), plus 5 standalone modular part `.glb` files and calibrated 4K/2K PBR maps.
+- **Rig & Animation:** 51-bone skeleton (24 humanoid core + 16 articulated 4-digit finger bones + 11 rigid prop/gaze/earflap sockets), 4 NLA clips (`Idle`, `Happy_Sway`, `Casual_Walk`, `Big_Wave_Hello`), and zero-Z-fight `Blink_L`/`Blink_R` morph targets.
+- **Verification:** Passes all `11/11` automated QA checks ([`qa_validation_report.json`](assets/nonon-hero-3d/qa_validation_report.json)), with full 360° turntable/motion reels and macro inspection sheets in [`assets/nonon-hero-3d/previews/`](assets/nonon-hero-3d/previews/).
+- Stored outside `public/` so web builds and static worker deployments stay lean and unaffected.
+
 Milady's original metadata URL for token #1000 incorrectly serves #1001. The
 sample uses the correctly identified official maker record, which matches the
 current original #1000 image. The conflicting raw response is retained locally.

@@ -1,0 +1,26 @@
+{
+  "hood_brown_srgb": [
+    0.3905,
+    0.255,
+    0.1735
+  ],
+  "hood_brown_hex": "#64412c",
+  "cream_pad_srgb": [
+    0.7796,
+    0.6789,
+    0.5909
+  ],
+  "cream_pad_hex": "#c7ad97",
+  "mint_srgb": [
+    0.1475,
+    0.5078,
+    0.3505
+  ],
+  "mint_hex": "#268159",
+  "skin_srgb": [
+    0.9,
+    0.88,
+    0.92
+  ],
+  "skin_hex": "#e6e0eb"
+}
